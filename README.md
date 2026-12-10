@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="./assets/maki-header-dark.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/maki-header-dark-mobile.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/maki-header-light-mobile.svg" />
-  <img src="./assets/maki-header-light.svg" alt="Maki — Stop Looking, Start Learning." width="100%" />
+  <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="./assets/maki-header-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/maki-header-dark-mobile.svg?v=2" />
+  <source media="(max-width: 640px)" srcset="./assets/maki-header-light-mobile.svg?v=2" />
+  <img src="./assets/maki-header-light.svg?v=2" alt="Maki — Stop Looking, Start Learning." width="100%" />
 </picture>
 
 ### 个人作品
