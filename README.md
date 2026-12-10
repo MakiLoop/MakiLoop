@@ -16,7 +16,7 @@
   </a>
 </p>
 
-**[hello-agent-memory](https://github.com/MakiLoop/hello-agent-memory)** — 开源电子书《AI 如何拥有记忆？Agent Memory：从认知原理到系统设计》。从认知科学的记忆分类讲到工程上的四个组件与三条数据流，再拆解 MemGPT、Mem0、Zep 等代表系统，附手绘风格配图与配套实验。<br>
+**[hello-agent-memory](https://github.com/MakiLoop/hello-agent-memory)** — 由个人学习经历与博客整理而成的开源电子书：《AI 如何拥有记忆？Agent Memory：从认知原理到系统设计》。从认知科学的记忆分类讲到工程上的四个组件与三条数据流，使用同一框架拆解 MemGPT、Mem0、Zep 等代表系统，附手绘风格配图与配套实验。<br>
 [在线阅读](https://makiloop.github.io/hello-agent-memory/) · [下载 PDF](https://github.com/MakiLoop/hello-agent-memory/releases/latest) · [动手实验](https://github.com/MakiLoop/hello-agent-memory/tree/main/labs)
 
 ### 联系
